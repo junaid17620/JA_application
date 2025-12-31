@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">J&amp;A application</string>
+
+    <string-array name="categories_array">
+        <item>Necklaces</item>
+        <item>Rings</item>
+        <item>Bracelets</item>
+        <item>Men</item>
+    </string-array>
+</resources>
